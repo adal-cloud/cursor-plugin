@@ -1,0 +1,13 @@
+{
+  "name": "adal-cloud",
+  "version": "1.0.0",
+  "description": "Give AI agents public HTTPS endpoints to receive and inspect webhooks and other incoming HTTP requests.",
+  "author": {
+    "name": "ADAL CLOUD LLP"
+  },
+  "homepage": "https://adal.cloud/en/docs/mcp/quickstart",
+  "repository": "https://github.com/adal-cloud/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/adal-cloud.png",
+  "keywords": ["webhooks", "http", "mcp"]
+}

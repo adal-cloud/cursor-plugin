@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "adal-cloud": {
+      "url": "https://mcp.adal.cloud/mcp"
+    }
+  }
+}
