@@ -1,6 +1,6 @@
 {
   "name": "adal-cloud",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "description": "Give AI agents public HTTPS endpoints to receive and inspect webhooks, and send HTTP requests with delivery details.",
   "author": {
     "name": "ADAL CLOUD LLP"
